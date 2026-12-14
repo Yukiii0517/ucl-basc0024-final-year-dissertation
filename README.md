@@ -6,7 +6,7 @@ This is my final-year dissertation for the BASc Arts and Sciences at University 
 
 ## Topic
 
-The dissertation looks at **why liquidity providers (LPs) provide liquidity in automated market makers (AMMs)**.
+The dissertation focus on **why liquidity providers (LPs) provide liquidity in automated market makers (AMMs)**.
 
 ## Files
 
